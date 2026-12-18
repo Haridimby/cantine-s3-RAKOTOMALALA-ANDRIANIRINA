@@ -35,7 +35,7 @@ class ReservationController
         $couverts = (string)($req->couverts ?? '');
         $debut    = (string)($req->date_debut ?? '');
         $fin      = (string)($req->date_fin ?? '');
-        $dateJour = (string)($req->date_jour ?? '2026-03-02');
+        $dateJour = (string)($req->date_jour ?? '2026-12-18');
 
         $saisie = ['client' => $client, 'menu' => $menu, 'couverts' => $couverts,
                    'date_debut' => $debut, 'date_fin' => $fin];

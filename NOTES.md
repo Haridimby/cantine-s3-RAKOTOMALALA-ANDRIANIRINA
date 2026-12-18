@@ -4,8 +4,8 @@
 
 | | Nom et prénom | Numéro d'étudiant | Identifiant GitHub ou GitLab |
 |---|---|---|---|
-| Étudiant A |  | ETU | |
-| Étudiant B | RAKOTOMALALA Haridimby Fortunat| ETU004957 |haridimby |
+| Étudiant A | RAKOTOMALALA Haridimby Fortunat| ETU004957 |haridimby |
+| Étudiant B |  | ETU | |
 
 Adresse du dépôt public : https://github.com/Haridimby/cantine-s3-RAKOTOMALALA-ANDRIANIRINA.git
 
@@ -88,9 +88,9 @@ Cherchez une méthode avec `intdiv` ou avec `%` (le reste de la division), puis 
 
 ### Niveau 1
 
-1. 
-2. 
-3. 
+1.  les contrôles du navigateur se contournent facilement  et la requête arrive quand même au serveur. Seul le code PHP voit toutes les requêtes.
+2. Elle verrait des réservations en double dans la liste
+3. l'ordre rend le résultat prévisible  et les règles suivantes supposent que les précédentes sont passées : R3 et R4 ont besoin de dates valides .
 
 ### Niveau 2
 
