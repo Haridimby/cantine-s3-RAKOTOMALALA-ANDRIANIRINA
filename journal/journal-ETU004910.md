@@ -12,7 +12,7 @@ Une ligne par tâche (ou par correction importante).
 
 | Date | Tâche | Hash du commit | Jeux d'essai vérifiés (numéros) | Relecture croisée (qui a relu, remarque) |
 |---|---|---|---|---|
-| 2026-12-18 | T3 | 6480626 | | ETU004957 |
+| 2026-12-18 | T3 | ba4ba67 | | ETU004957 |
 | | | | | |
 | | | | | |
 
