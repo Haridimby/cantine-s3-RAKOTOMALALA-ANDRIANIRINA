@@ -11,8 +11,8 @@ Une ligne par tâche (ou par correction importante).
 
 | Date | Tâche | Hash du commit | Jeux d'essai vérifiés (numéros) | Relecture croisée (qui a relu, remarque) |
 |---|---|---|---|---|
-| | | | | |
-| | | | | |
+|18/12/2026 |POST /reserver |ece7e28 | N1-09 (accepté, ligne enregistrée avec montant 0 et statut confirmee)| |
+| 18/12/2026| T2 : R1, validation du nom, des couverts et du menu | 	N1-01 (nom absent), N1-03 (nom de 41 lettres)| | |
 | | | | | |
 
 ## Difficultés rencontrées

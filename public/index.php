@@ -51,11 +51,10 @@ Flight::route('POST /reserver', function () {
     $menus = $pdo->query('SELECT code FROM menus')->fetchAll(PDO::FETCH_COLUMN);
 
     // Ordre imposé : R1, R2, puis R3, R4 (à ajouter quand B aura fini).
+
     $erreur = controlerR1($client, $couverts, $menu, $menus);
 
-    if ($erreur === null) {
-        $erreur = controlerR2($debut, $fin);
-    }
+    
     // if ($erreur === null) { $erreur = controlerR3(...); }
     // if ($erreur === null) { $erreur = controlerR4(...); }
     if ($erreur !== null) {

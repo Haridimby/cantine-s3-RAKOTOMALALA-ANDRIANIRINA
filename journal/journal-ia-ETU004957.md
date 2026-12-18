@@ -10,7 +10,7 @@ Une ligne par demande.
 
 | N° | Date | Outil | Demande (résumé) | Réponse : gardée, modifiée ou rejetée (pourquoi) | Vérification faite | Hash du commit |
 |---|---|---|---|---|---|---|
-| 1 | | | | | | |
+| 1 | 18 12 2026| gpt |comment compter  le nombre de caractères d'une chaîne de caractères en php et comment savoir si une chaîne contient uniquement des chiffres, sans aucun autre caractère |garde car je connnais pas la syntaxe | | |
 | 2 | | | | | | |
 
 ## Bilan personnel
