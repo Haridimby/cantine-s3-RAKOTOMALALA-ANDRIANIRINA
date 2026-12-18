@@ -1,0 +1,40 @@
+<?php
+namespace App;
+
+use App\Models\Reservation;
+use DateTime;
+
+class Regles{
+    //R3 : Le premier jour doit tomber au moins 2 jours après la date du jour.
+    public static function verifierR3(string $dateDebut, string $dateJour){
+        $dateJour2 = new DateTime($dateJour);
+        $dateDebut2 = new DateTime($dateDebut);
+
+        $dateMinimum = $dateJour2->modify('+2 days');
+
+        if ($dateDebut2 < $dateMinimum) {
+            return 'R3 : Le premier jour doit tomber au moins 2 jours après la date du jour.';
+        }
+
+        return null;
+    }
+
+    // R4: la capacite de 120 reservation est depassee.
+    public static function verifierR4(Reservation $modeleReservations, string $dateDebut, string $dateFin, int $couvertsDemandes) {
+        $jour = new DateTime($dateDebut);
+        $dernierJour = new DateTime($dateFin);
+
+        while ($jour <= $dernierJour) {
+            $dateEnCours = $jour->format('Y-m-d');
+            $couvertsDejaReserves = $modeleReservations->couvertsConfirmesPourJour($dateEnCours);
+
+            if ($couvertsDejaReserves + $couvertsDemandes > 120) {
+                return "R4: la capacite de 120 reservation est depassee.";
+            }
+
+            $jour->modify('+1 day');
+        }
+
+        return null;
+    }
+}
