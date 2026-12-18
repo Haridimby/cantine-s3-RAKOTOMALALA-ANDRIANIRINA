@@ -58,7 +58,7 @@ class ReservationController
                 (int)$couverts
             );
         }
-
+        
         if ($erreur !== null) {
             self::afficher($erreur, 'erreur', $saisie, $dateJour);
             return;
