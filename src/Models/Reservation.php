@@ -19,7 +19,7 @@ class Reservation {
                AND date_debut <= :dateFin
                AND date_fin >= :dateDebut"
         );
-Regles
+
         // Les deux dates sont le meme jour
         $requete->execute([
             'dateFin' => $jour,

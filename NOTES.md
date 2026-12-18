@@ -4,10 +4,10 @@
 
 | | Nom et prénom | Numéro d'étudiant | Identifiant GitHub ou GitLab |
 |---|---|---|---|
-| Étudiant A | | ETU | |
-| Étudiant B | | ETU | |
+| Étudiant A |  | ETU | |
+| Étudiant B | RAKOTOMALALA Haridimby Fortunat| ETU004957 |haridimby |
 
-Adresse du dépôt public : 
+Adresse du dépôt public : https://github.com/Haridimby/cantine-s3-RAKOTOMALALA-ANDRIANIRINA.git
 
 ---
 
