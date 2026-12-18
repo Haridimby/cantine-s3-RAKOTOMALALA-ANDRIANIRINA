@@ -2,6 +2,8 @@
 
 function controlerR1(string $client, string $couverts, string $menu, array $menusValides): ?string
 {
+    //  === Partie R1 ====
+
     // Nom : 1 à 40 caractères après avoir enlevé les espaces du début et de la fin
     $nom = trim($client);
     $longueur = mb_strlen($nom);
@@ -21,5 +23,37 @@ function controlerR1(string $client, string $couverts, string $menu, array $menu
     }
 
     return null; // tout est correct
-}
 
+
+    //  === Partie R2 ====
+    function parserDate(string $texte): ?DateTimeImmutable
+    {
+        $texte = trim($texte);
+        $date = DateTimeImmutable::createFromFormat('!Y-m-d', $texte);
+
+        // PHP corrige les dates impossibles (2026-02-30 devient 2026-03-02).
+        // On compare donc avec le texte d'origine pour les refuser.
+        if ($date === false || $date->format('Y-m-d') !== $texte) {
+            return null;
+        }
+        return $date;
+    }
+    
+    function controlerR2(string $debut, string $fin): ?string
+    {
+        $d = parserDate($debut);
+        $f = parserDate($fin);
+
+        if ($d === null || $f === null) {
+            return "R2 : les dates doivent être au format AAAA-MM-JJ et exister.";
+        }
+        if ($f < $d) {
+            return "R2 : la date de fin ne peut pas être avant la date de début.";
+        }
+        $nbJours = $d->diff($f)->days + 1; // premier et dernier jour compris
+        if ($nbJours > 5) {
+            return "R2 : la réservation ne peut pas dépasser 5 jours.";
+        }
+        return null;
+    }
+}
